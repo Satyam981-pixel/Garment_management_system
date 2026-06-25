@@ -1,0 +1,12 @@
+{
+    "kapada": [
+        {
+            "Type": "Shirt",
+            "Client": "ABC garments",
+            "Vendor": "ABC",
+            "Quantity": "500",
+            "Color": "Black"
+        }
+    ],
+    "materials": []
+}

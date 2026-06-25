@@ -1,0 +1,16 @@
+[
+    {
+        "Date": "2026-06-25",
+        "Company": "ABC garments",
+        "Product": "T-shirt",
+        "Rolls Used": "10",
+        "Kg/Meter": "50",
+        "Layer Length": "20",
+        "Colour": "Blue",
+        "Layer No": "20",
+        "Pieces": "500",
+        "Size": "M",
+        "Average": "0.10",
+        "Remarks": "First Batch"
+    }
+]
